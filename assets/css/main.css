@@ -446,7 +446,7 @@
     --border-soft:#333333; --border-faint:#111111; --input-bg:#000000; --input-focus:#111111;
     --btn-bg:#111111; --btn-text:#E8E8E8; --header-grad:#000000;
     --title-grad:linear-gradient(to bottom,#222222,#000000); --nav-bg:#000000; --strip-bg:#000000;
-    --mark-bg:#000000; --mark-text:#5ED0F0; --hover-border:#B8B8B8;
+    --mark-bg:#000000; --mark-text:#5ED0F0; --hover-border:#B8B8B8; --degree-1:#2e7d32; --degree-1-bg:#1b3a17; --degree-1-text:#8fd08a; --degree-2:#e67e00; --degree-2-bg:#3a2605; --degree-2-text:#f0a75e; --degree-3:#8e24aa; --degree-3-bg:#2c1840; --degree-3-text:#c9a3e8;
   }
   /* CTPETEAMS: module title headers take the triangle blue, on a dark strip so they read. */
 :root[data-theme="ctpeteams"] .block-title{color:#5ED0F0}
@@ -898,7 +898,7 @@
     --border-soft:#333333; --border-faint:#111111; --input-bg:#000000; --input-focus:#111111;
     --btn-bg:#111111; --btn-text:#E8E8E8; --header-grad:#000000;
     --title-grad:linear-gradient(to bottom,#222222,#000000); --nav-bg:#000000; --strip-bg:#000000;
-    --mark-bg:#000000; --mark-text:#F0A75E; --hover-border:#B8B8B8;
+    --mark-bg:#000000; --mark-text:#F0A75E; --hover-border:#B8B8B8; --degree-1:#2e7d32; --degree-1-bg:#1b3a17; --degree-1-text:#8fd08a; --degree-2:#e67e00; --degree-2-bg:#3a2605; --degree-2-text:#f0a75e; --degree-3:#8e24aa; --degree-3-bg:#2c1840; --degree-3-text:#c9a3e8;
   }
   /* CTPENN: module title headers take the lighter orange, on a dark strip so they read. */
 :root[data-theme="ctpenn"] .block-title{color:#F0A75E}
@@ -1428,6 +1428,11 @@
       .site-head .tagline{margin:3px 0 0; color:#ffffff; opacity:.92; font-size:12.5px; text-shadow:0 1px 2px rgba(0,0,0,.5)}
       .head-right{margin-left:auto; text-align:right; color:#ffffff; font-size:11.5px; text-shadow:0 1px 2px rgba(0,0,0,.5)}
       .head-right .onair{display:inline-flex; align-items:center; gap:6px; font-weight:bold; letter-spacing:.08em}
+      .signin-area .signin-btn,.signin-area .join-btn{display:inline-block; padding:7px 14px; border-radius:4px; font-size:12.5px; letter-spacing:.05em; text-decoration:none; text-shadow:none; font-weight:bold}
+      .signin-area .signin-btn{border:1px solid var(--border-soft); background:var(--btn-bg); color:var(--btn-text); margin-right:8px}
+      .signin-area .join-btn{border:1px solid var(--link); background:var(--link); color:var(--surface)}
+      .signin-area .signin-note{margin-top:6px; font-size:11px; color:#9fb4e8; text-shadow:none}
+      .signin-area .signin-note a{color:#dfe8ff; text-decoration:underline}
       .dot{width:9px; height:9px; border-radius:50%; background:#ff3b30; display:inline-block; box-shadow:0 0 6px #ff3b30}
       .dot.live{animation:pulse 1.6s ease-in-out infinite}
       @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
