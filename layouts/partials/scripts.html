@@ -3,3 +3,4 @@
 <script src="/js/wallpapers-rotator.js" defer></script>
 <script src="/js/ctp-music.js" defer></script>
 <script src="/js/ctpteams.js" defer></script>
+{{ range .Params.extra_js }}<script src="/{{ . }}"></script>{{ end }}

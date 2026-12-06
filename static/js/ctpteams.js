@@ -7,6 +7,12 @@
 (function(){
   document.documentElement.classList.add('js');
 
+  /* The view switcher + task detail below are the HOMEPAGE's prototype:
+     they only run where the homepage view tabs exist. On other pages
+     (Wall, Portal, Manual, Dev Record) they must not run — the Portal
+     has its own [data-task] cards and a #board section that this code
+     would otherwise hijack. */
+  if (document.querySelector('[data-view-tab]')) {
   /* ----- View switching ----- */
   var VIEWS = ['dashboard','board','team','task','energy'];
   var tabs = document.querySelectorAll('[data-view-tab]');
@@ -89,6 +95,8 @@
       if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); showTask(card.getAttribute('data-task')); }
     });
   });
+
+  } /* end [data-view-tab] guard — homepage view switcher + task detail */
 
   /* ----- Hero: random loader + staggered rotator -----
      Natural (human) and abstract (CG) slides interchange — never two of

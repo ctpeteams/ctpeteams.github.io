@@ -4,6 +4,9 @@
    same colour in every theme). No url() references exist in this
    CSS, so no path rewriting was needed. */
 
+/* Status colors for the Wall / Project Portal (shared by all themes). */
+:root{ --flow:#2AA5C4; --blocked:#e05a4e; --stalled:#e09a2b; --ok:#2ecc71; }
+
       /* Phone tap targets: at least 36px tall for standalone controls. */
       button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.25rem; }
     
