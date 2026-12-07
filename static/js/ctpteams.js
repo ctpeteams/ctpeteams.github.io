@@ -128,19 +128,45 @@
     loadHeroImg(current);
     current.classList.add('is-active');
     var nextKind = current.getAttribute('data-kind') === 'natural' ? 'abstract' : 'natural';
-    setInterval(function(){
+    var heroTimer = null;
+    function showHeroSlide(img){
+      if(!img || img === current) return;
+      current.classList.remove('is-active');
+      loadHeroImg(img);
+      img.classList.add('is-active');
+      current = img;
+      nextKind = current.getAttribute('data-kind') === 'natural' ? 'abstract' : 'natural';
+    }
+    function autoAdvance(){
       var pool = nextKind === 'natural' ? naturals : abstracts;
       if(!pool.length) pool = nextKind === 'natural' ? abstracts : naturals;
       var next = current;
       while(next === current && pool.length > 1){
         next = pool[Math.floor(Math.random() * pool.length)];
       }
-      current.classList.remove('is-active');
-      loadHeroImg(next);
-      next.classList.add('is-active');
-      current = next;
-      nextKind = nextKind === 'natural' ? 'abstract' : 'natural';
-    }, 5000);
+      showHeroSlide(next);
+    }
+    function startHeroTimer(){
+      if(heroTimer) clearInterval(heroTimer);
+      heroTimer = setInterval(autoAdvance, 5000);
+    }
+    /* "‹ ›" arrows: step one hero at a time in DOM order and restart the 5s timer. */
+    var stage = document.querySelector('.xfade-stage');
+    if(stage){
+      var prevBtn = stage.querySelector('.xfade-prev');
+      var nextBtn = stage.querySelector('.xfade-next');
+      if(prevBtn) prevBtn.addEventListener('click', function(){
+        var i = Array.prototype.indexOf.call(heroImgs, current);
+        showHeroSlide(heroImgs[(i - 1 + heroImgs.length) % heroImgs.length]);
+        startHeroTimer();
+      });
+      if(nextBtn) nextBtn.addEventListener('click', function(){
+        var i = Array.prototype.indexOf.call(heroImgs, current);
+        showHeroSlide(heroImgs[(i + 1) % heroImgs.length]);
+        startHeroTimer();
+      });
+    }
+    startHeroTimer();
   } else if(heroImgs.length === 1){
     heroImgs[0].classList.add('is-active');
   }

@@ -1560,9 +1560,23 @@
       .xfade-hero .xfade-stage img.is-active{opacity:1}
       .xfade-hero .xfade-cap{background:var(--surface); border-top:1px solid var(--border-soft); padding:10px; font-size:13.5px; color:var(--text-2); line-height:1.45}
       .xfade-hero .xfade-cap b{color:var(--heading)}
+      /* Hero arrows — "‹ ›" step one slide at a time in DOM order, restart the 5s timer.
+         CTPETEAMS theme only: Midnight black (--page #000000) + triangle blue #5ED0F0
+         (--mark-bg / --title-text). Resting: black disc, blue chevron. Hover: the CTP
+         mark itself — blue disc, black chevron (--mark-text). No white, no grey. */
+      .xfade-hero .xfade-arrow{position:absolute; top:50%; transform:translateY(-50%); z-index:2;
+        width:44px; height:44px; padding:0; border:1px solid var(--mark-bg, #5ED0F0); border-radius:50%;
+        background:rgba(0,0,0,.55); color:var(--title-text, #5ED0F0); font-size:28px; line-height:1; cursor:pointer;
+        display:flex; align-items:center; justify-content:center; text-align:center}
+      .xfade-hero .xfade-arrow:hover, .xfade-hero .xfade-arrow:focus-visible{background:var(--mark-bg, #5ED0F0); color:var(--mark-text, #000000); border-color:var(--mark-bg, #5ED0F0); outline:none}
+      .xfade-hero .xfade-prev{left:10px}
+      .xfade-hero .xfade-next{right:10px}
       /* Mobile: taller stage so the crossfade is actually visible */
       @media (max-width:700px){
         .xfade-hero .xfade-stage{aspect-ratio:16/9}
+        .xfade-hero .xfade-arrow{width:40px; height:40px; font-size:24px}
+        .xfade-hero .xfade-prev{left:6px}
+        .xfade-hero .xfade-next{right:6px}
       }
 
       /* Free wallpapers rotator — portrait phone wallpapers, dissolving crossfade */
