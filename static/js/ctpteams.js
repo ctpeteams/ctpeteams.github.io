@@ -31,7 +31,15 @@
       t.classList.toggle('is-active', on);
       t.setAttribute('aria-selected', on ? 'true' : 'false');
     });
-    try{ history.replaceState(null, '', '#' + name); }catch(e){}
+    /* Dashboard is the default view: keep the URL clean (plain root, no
+       hash). Other views get their #hash so they are linkable. */
+    try{
+      if(name === 'dashboard'){
+        history.replaceState(null, '', location.pathname + location.search);
+      } else {
+        history.replaceState(null, '', '#' + name);
+      }
+    }catch(e){}
     if(scroll && sections[name]){
       sections[name].scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
