@@ -106,16 +106,19 @@
 
   } /* end [data-view-tab] guard — homepage view switcher + task detail */
 
-  /* ----- Hero: random loader + staggered rotator -----
+  /* ----- Hero: eager first slide + staggered rotator -----
      Natural (human) and abstract (CG) slides interchange — never two of
-     the same kind in a row. On every page load a random slide is shown
-     first, then every 5s a random slide of the opposite kind crossfades in. */
+     the same kind in a row. The first slide is eager in the markup so the
+     stage is never black on slow data; then every 5s a random slide of
+     the opposite kind crossfades in. */
   var heroImgs = document.querySelectorAll('.xfade-stage img');
-  /* Mobile delivery: hero slides carry data-src/data-srcset (and the
-     <picture> <source> carries data-srcset) and fetch nothing until they
-     are shown. Load a slide's real sources just before it is displayed,
-     so the phone downloads only the visible slide on load — and the
-     <picture> media query serves it the -800 file regardless of DPR. */
+  /* Mobile delivery: hero slides after the first carry data-src/data-srcset
+     (and the <picture> <source> carries data-srcset) and fetch nothing
+     until they are shown. Load a slide's real sources just before it is
+     displayed, so the phone downloads only the visible slide on load — and
+     the <picture> media query serves it the -800 file regardless of DPR.
+     The first slide is eager in the markup (real src/srcset), so it is
+     already loading when this script runs — start on it, never random. */
   function loadHeroImg(img){
     if(!img || !img.hasAttribute('data-src')) return;
     var pic = img.parentNode;
@@ -132,7 +135,9 @@
     heroImgs.forEach(function(img){
       (img.getAttribute('data-kind') === 'natural' ? naturals : abstracts).push(img);
     });
-    var current = heroImgs[Math.floor(Math.random() * heroImgs.length)];
+    /* First paint: slide 0 is eager in the markup, so it is the one
+       showing when this script runs. Later slides rotate randomly. */
+    var current = heroImgs[0];
     loadHeroImg(current);
     current.classList.add('is-active');
     var nextKind = current.getAttribute('data-kind') === 'natural' ? 'abstract' : 'natural';
