@@ -1876,7 +1876,8 @@
     
       /* ===== CTPETEAMS prototype ===== */
       .proto-hero{display:flex; gap:16px; align-items:flex-start; margin-top:10px}
-      .proto-hero img{width:260px; max-width:40%; height:auto; display:block; border:1px solid var(--border-soft)}
+      .proto-hero picture{flex:0 0 260px; max-width:40%; display:block}
+      .proto-hero img{width:100%; max-width:100%; height:auto; display:block; border:1px solid var(--border-soft)}
       .proto-hero p{margin:0 0 10px}
       .proto-tabs{display:flex; gap:6px; flex-wrap:wrap; margin:12px 0 4px}
       .proto-tab{font-family:inherit; font-size:13px; font-weight:bold; padding:8px 14px; cursor:pointer; background:var(--surface); color:var(--text); border:1px solid var(--border-soft); border-radius:4px}
@@ -1927,6 +1928,7 @@
       @media (max-width:700px){
         .board{grid-template-columns:1fr}
         .proto-hero{flex-direction:column}
+        .proto-hero picture{flex:0 0 auto; width:100%; max-width:100%}
         .proto-hero img{width:100%; max-width:100%}
         .before-after{grid-template-columns:1fr}
         .task-detail{grid-template-columns:1fr}
