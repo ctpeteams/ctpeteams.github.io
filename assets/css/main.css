@@ -1957,3 +1957,8 @@
       .entry-footer a.muse-banner { text-decoration: none; }
 /* Long unbroken URLs must wrap on narrow screens, not run off the page. */
 .block-body a { overflow-wrap: anywhere; }
+
+/* CTPETEAMS brand lock (Dec 7, 2026): the site title stays CTPETEAMS blue
+   (#5ED0F0) in every theme. The title is the CTPETEAMS brand mark, so it
+   does not follow the active theme's title color (e.g. CTPENN II orange). */
+:root[data-theme] .site-head h1{color:#5ED0F0}
