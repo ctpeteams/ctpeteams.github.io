@@ -1,0 +1,19 @@
+[book]
+title = "CTPETEAMS User Manual"
+authors = ["Resofactor"]
+description = "The user manual for CTPETEAMS, team and project management via C-domain."
+language = "en"
+multilingual = false
+src = "src"
+
+[build]
+build-dir = "book"
+create-missing = false
+
+[output.html]
+default-theme = "coal"
+preferred-dark-theme = "coal"
+additional-css = ["themes.css", "ctpverse.css"]
+additional-js = ["ctpverse-theme.js"]
+git-repository-url = "https://github.com/ctpteams/ctpeteams.github.io"
+edit-url-template = "https://github.com/ctpteams/ctpeteams.github.io/edit/main/docs/{path}"
