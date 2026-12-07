@@ -9,7 +9,7 @@
   var slides = document.querySelectorAll('.wp-stage .wp-slide');
   var label = document.getElementById('wallpapers-rotator-label');
   if(!slides.length) return;
-  var idx = 0, timer = null, reduceMotion = false;
+  var idx = -1, timer = null, reduceMotion = false, pending = -1;
   try{ reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches; }catch(e){}
   function nameOf(slide){
     var img = slide.querySelector('img');
@@ -30,11 +30,44 @@
     if(source) source.removeAttribute('data-srcset');
   }
   function show(i){
-    slides[idx].classList.remove('is-active');
-    idx = i;
-    loadWpImg(slides[idx]);
-    slides[idx].classList.add('is-active');
-    if(label){ label.textContent = nameOf(slides[idx]); }
+    /* A slide only becomes visible once its image has actually arrived —
+       never a broken icon or a black stage on slow data. While one slide
+       is still loading, further ticks keep returning here instead of
+       queuing up. A broken file is skipped, not shown. */
+    if(i === idx || i === pending) return;
+    var target = slides[i];
+    var img = target.querySelector('img');
+    function activate(){
+      pending = -1;
+      if(idx >= 0) slides[idx].classList.remove('is-active');
+      idx = i;
+      target.classList.add('is-active');
+      if(label){ label.textContent = nameOf(target); }
+      /* Preload the following slide during this 5s window, so its turn
+         is never a black wait on slow data. */
+      loadWpImg(slides[(i + 1) % slides.length]);
+    }
+    if(!img){ activate(); return; }
+    if(img.hasAttribute('data-src')){
+      pending = i;
+      var settled = false;
+      var done = function(ok){
+        if(settled || pending !== i) return;
+        settled = true;
+        if(ok){ activate(); }
+        else { pending = -1; var n = (i + 1) % slides.length; if(n !== idx) show(n); }
+      };
+      img.addEventListener('load', function(){ done(true); }, { once: true });
+      img.addEventListener('error', function(){ done(false); }, { once: true });
+      loadWpImg(target);
+      if(img.complete){ done(img.naturalWidth > 0); }
+    } else if(img.complete && img.naturalWidth === 0){
+      /* Eager slide (slide 0) that failed to load: skip it, never show it. */
+      var n2 = (i + 1) % slides.length;
+      if(n2 !== idx) show(n2);
+    } else {
+      activate();
+    }
   }
   function next(){ show((idx + 1) % slides.length); }
   function stop(){ if(timer){ clearInterval(timer); timer = null; } }

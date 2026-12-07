@@ -31,6 +31,11 @@
                 .sky-rot a{position:absolute;inset:0;display:block;line-height:0;opacity:0;pointer-events:none;transition:opacity 1.5s ease}
                 .sky-rot a.on{opacity:1;pointer-events:auto}
                 .sky-rot img{display:block;width:100%;height:auto}
+                /* Mobile: the columns stack and the module is ~390px wide — the
+                   154px cap left the ad narrow with black voids on both sides.
+                   On phones the skyscraper fills the module width instead
+                   (aspect kept). Desktop sidebar behavior unchanged. */
+                @media (max-width:700px){.sky-rot{max-width:none}}
               </style>
                 <div class="sky-rot">
                   <a href="https://ctp-eos.github.io/sponsors/" target="_blank" rel="noopener noreferrer" aria-label="CTP-EOS — Become a corporate sponsor">

@@ -1617,8 +1617,13 @@
          Preview only: the 9:20 wallpaper at full column width runs ~570px tall
          on desktop and ~770px on a phone, shoving every module below it down
          the page. Cap the stage at 190px wide (422px tall), centred — the full
-         wallpaper is one tap away via the download link. */
+         wallpaper is one tap away via the download link.
+         Mobile override (Resofactor, Dec 7): the 190px cap left the stage
+         narrow with black voids on both sides once the columns stack, so on
+         phones the stage fills the module width instead. Desktop keeps the
+         190px cap. */
       .wp-stage{position:relative; aspect-ratio:9/20; max-width:190px; margin:0 auto; overflow:hidden; background:#000; line-height:0}
+      @media (max-width:700px){.wp-stage{max-width:none}}
       .wp-stage .wp-slide{position:absolute; inset:0; display:block; opacity:0; transition:opacity 1s ease; pointer-events:none}
       .wp-stage .wp-slide.is-active{opacity:1; pointer-events:auto}
       .wp-stage .wp-slide img{display:block; width:100%; height:100%; object-fit:contain}
