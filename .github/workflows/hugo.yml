@@ -1,3 +1,22 @@
+# CTPETEAMS — Hugo + mdBook deploy workflow (CAFE STEP via browser task)
+#
+# Same as hugo.yml, plus an mdBook build: the User Manual source lives in
+# docs/ (book.toml + src/SUMMARY.md). The workflow builds mdBook and merges
+# its output into Hugo's public/manual/ before the Pages artifact upload, so
+# the single Pages deployment serves both the Hugo site and /manual/.
+# mdBook v0.4.40 (verified: the release tarball downloads and builds docs/).
+#
+# The merge step removes Hugo's own /manual/ output first (content/manual/
+# still builds Hugo chapter pages until it is removed in a follow-up), so
+# public/manual/ holds ONLY the mdBook output — no stale duplicates.
+#
+# NOTE: this file CANNOT be pushed via the GitHub API (token lacks workflow
+# scope). Add it through the GitHub web UI: repo ctpteams/ctpeteams.github.io
+# > .github/workflows/hugo.yml > replace contents with this file > Commit.
+# After it lands and /manual/ is confirmed serving the mdBook, remove
+# content/manual/ (and layouts/manual/) in a follow-up push — the mdBook is
+# then the single source for the manual.
+
 # Build the CTPETEAMS Hugo site and publish to GitHub Pages.
 name: Deploy Hugo site to Pages
 
@@ -24,11 +43,17 @@ jobs:
     runs-on: ubuntu-latest
     env:
       HUGO_VERSION: 0.152.2
+      MDBOOK_VERSION: 0.4.40
     steps:
       - name: Install Hugo CLI
         run: |
           wget -O ${{ runner.temp }}/hugo.deb https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_extended_${HUGO_VERSION}_linux-amd64.deb \
           && sudo dpkg -i ${{ runner.temp }}/hugo.deb
+      - name: Install mdBook
+        run: |
+          wget -O ${{ runner.temp }}/mdbook.tar.gz https://github.com/rust-lang/mdBook/releases/download/v${MDBOOK_VERSION}/mdbook-v${MDBOOK_VERSION}-x86_64-unknown-linux-gnu.tar.gz \
+          && tar -xzf ${{ runner.temp }}/mdbook.tar.gz -C ${{ runner.temp }} mdbook \
+          && sudo install -m 755 ${{ runner.temp }}/mdbook /usr/local/bin/mdbook
       - name: Checkout
         uses: actions/checkout@v4
         with:
@@ -40,6 +65,14 @@ jobs:
       - name: Build with Hugo
         run: |
           hugo --gc --minify --baseURL "${{ steps.pages.outputs.base_url }}/"
+      - name: Build mdBook manual
+        run: |
+          mdbook build docs
+      - name: Merge mdBook into Hugo output
+        run: |
+          rm -rf public/manual
+          mkdir -p public/manual
+          cp -r docs/book/. public/manual/
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
