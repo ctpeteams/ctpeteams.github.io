@@ -172,15 +172,28 @@ body {
    sign-in link may take the public to Vercel. */
 .ctp-site-chrome { position: static; z-index: 200; width: 100%; box-sizing: border-box; font-family: "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif; font-size: 15px; line-height: 1.55; }
 /* The sidebar scrolls with the page — it is not fixed and not sticky.
-   It sits at the top of the centre column (the column itself starts
-   below the site chrome, so no chrome-height offset is needed here)
-   and scrolls away with everything else, so its lower links are
-   reachable by scrolling the page (no separate sidebar scroll, no
-   frozen panel). The scrollbox flows normally instead of scrolling
-   on its own. #body-container is the sidebar's positioning context. */
-#body-container { position: relative; }
-#sidebar { position: absolute !important; top: 0 !important; left: 0 !important; bottom: auto !important; height: auto !important; }
+   It sits in the centre column (the column itself starts below the
+   site chrome, so no chrome-height offset is needed here) and scrolls
+   away with everything else, so its lower links are reachable by
+   scrolling the page (no separate sidebar scroll, no frozen panel).
+   The scrollbox flows normally instead of scrolling on its own.
+   --- TOC sidebar + book inside the centre column ---
+   mdBook's stock model pushes .page-wrapper 300px right when the TOC
+   sidebar is visible — that model assumes a full-width book. Inside
+   the site's narrow centre column it shoves the chapter text off the
+   right edge, where #body-container's overflow-x: clip cuts it off.
+   So the manual lays the TOC and the book out as an in-flow flex row
+   instead: the TOC is a fixed-width column, the book takes the rest,
+   nothing translates and nothing is clipped. The TOC toggle still
+   works: when the checkbox is unchecked the sidebar leaves the layout
+   entirely (display:none) and the book takes the full centre column. */
+#body-container { position: relative; display: flex; align-items: flex-start; }
+#sidebar { position: relative !important; top: auto !important; left: auto !important; bottom: auto !important; height: auto !important; flex: 0 0 var(--sidebar-width); width: var(--sidebar-width); }
 #sidebar .sidebar-scrollbox { position: static !important; overflow-y: visible !important; }
+#sidebar-toggle-anchor:checked ~ .page-wrapper { transform: none !important; }
+#sidebar-toggle-anchor:not(:checked) ~ .page-wrapper { transform: none !important; }
+#sidebar-toggle-anchor:not(:checked) ~ .sidebar { display: none; }
+.page-wrapper { flex: 1; min-width: 0; }
 .ctp-site-chrome .site-head { background: var(--header-grad); border: 1px solid var(--line); padding: 14px 16px; display: flex; align-items: center; gap: 14px; flex-wrap: wrap; width: 100%; box-sizing: border-box; }
 .ctp-site-chrome .site-head .mark { width: 64px; height: 64px; flex: 0 0 auto; display: flex; align-items: center; justify-content: center; background: var(--mark-bg); color: var(--mark-text); border: 1px solid var(--line); font-family: "Orbitron", Tahoma, Verdana, sans-serif; font-weight: bold; font-size: 19px; letter-spacing: .04em; line-height: 1; white-space: nowrap; }
 /* CTPETEAMS brand lock (Dec 7, 2026): the site title stays CTPETEAMS blue
