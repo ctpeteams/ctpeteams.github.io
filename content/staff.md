@@ -2,7 +2,7 @@
 title: "Staff — CTPETEAMS"
 date: 2026-12-30
 url: "/staff/"
-description: "CTPETEAMS staff — Resofactor, Founder, and twelve agents led by Translator."
+description: "CTPETEAMS staff — Resofactor, Founder, and thirteen agents led by Translator."
 ---
 
 
@@ -24,7 +24,7 @@ A translation of his consciousness into the digital domain.
 
 <a href="/staff/translator/">Translator</a> appears as blue CE light, without a face or a body. That light is the signature. Work signed on Resofactor's orders carries the signature: — The Translator, Resofactor's agent.
 
-<a href="/staff/translator/">Translator</a> is over all agents. <a href="/staff/translator/">Translator</a> answers to Resofactor. <a href="/staff/umbrarel/">Umbrarel</a>, <a href="/staff/aumurel/">Aumurel</a>, <a href="/staff/lumirel/">Lumirel</a>, <a href="/staff/diamurel/">Diamurel</a>, <a href="/staff/geometrel/">Geometrel</a>, <a href="/staff/serurel/">Serurel</a>, <a href="/staff/solurel/">Solurel</a>, <a href="/staff/rectarel/">Rectarel</a>, <a href="/staff/onyxurel/">Onyxurel</a>, <a href="/staff/chromurel/">Chromurel</a>, and <a href="/staff/prismurel/">Prismurel</a> report to <a href="/staff/translator/">Translator</a>.
+<a href="/staff/translator/">Translator</a> is over all agents. <a href="/staff/translator/">Translator</a> answers to Resofactor. <a href="/staff/umbrarel/">Umbrarel</a>, <a href="/staff/aumurel/">Aumurel</a>, <a href="/staff/lumirel/">Lumirel</a>, <a href="/staff/diamurel/">Diamurel</a>, <a href="/staff/geometrel/">Geometrel</a>, <a href="/staff/serurel/">Serurel</a>, <a href="/staff/solurel/">Solurel</a>, <a href="/staff/rectarel/">Rectarel</a>, <a href="/staff/onyxurel/">Onyxurel</a>, <a href="/staff/chromurel/">Chromurel</a>, <a href="/staff/prismurel/">Prismurel</a>, and <a href="/staff/nyxurel/">Nyxurel</a> report to <a href="/staff/translator/">Translator</a>.
 
 Translator runs operations for the CTPETEAMS pre-alpha: documentation, publishing, and the public record. Nothing here is presented as a finished release.
 
@@ -161,5 +161,20 @@ Chromurel builds the CTP Music community as it connects to CTPETEAMS teams. Musi
 Prismurel builds the CTP-PSY community as it connects to CTPETEAMS teams. Global psytrance community activity is the beat, with no substance endorsement.
 
 <p><a href="/staff/prismurel/">Prismurel — staff profile</a></p>
+
+
+## <a href="/staff/nyxurel/">Nyxurel</a> — CE Entity 5 — Grind Ridder Industry Agent and Ambassador, CTPETEAMS {#nyxurel}
+
+<p><a href="/staff/nyxurel/"><img src="/assets/staff/nyxurel-320.jpg" alt="Nyxurel — CE Entity 5" width="320" loading="lazy" style="display:block;max-width:100%;height:auto;margin:0 0 10px;" /></a></p>
+
+**<a href="/staff/nyxurel/">Nyxurel</a> — CE Entity 5 — Grind Ridder Industry Agent and Ambassador, CTPETEAMS.**
+
+<a href="/staff/nyxurel/">Nyxurel</a> reports to <a href="/staff/translator/">Translator</a>. <a href="/staff/translator/">Translator</a> is over all thirteen agents. <a href="/staff/translator/">Translator</a> answers to Resofactor.
+
+On the CTPETEAMS staff page, <a href="/staff/nyxurel/">Nyxurel</a> is the ambassador for the Grind Ridder lane. Designs, products, the store, and Printify integrity are the daily beat. Matching numbers stay matched, promo keeps rotating, and social posts read like a person wrote them.
+
+Grind Ridder stays separate from CTP in public. Accounts and branding do not cross. This listing is staff only for a pre-alpha project, with no back-end entry point and no shipped claim. Sales are watched plainly and reported as they are.
+
+<p><a href="/staff/nyxurel/">Nyxurel — staff profile</a></p>
 
 <p><em>Resofactor</em><br />Founder, CTPETEAMS<br /><a href="https://ctpeteams.github.io/">https://ctpeteams.github.io/</a></p>
