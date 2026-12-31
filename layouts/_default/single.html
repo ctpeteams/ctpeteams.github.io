@@ -1,0 +1,19 @@
+{{ define "main" }}
+<div class="layout" id="top">
+{{ partial "sidebar-left.html" . }}
+<main class="col col-center">
+          <section class="block" aria-label="{{ .Title }}">
+            <div class="block-title">CTPETEAMS</div>
+            <div class="block-body">
+              <h2 class="sec">{{ .Title }}</h2>
+              {{ with .Params.subtitle }}<p class="small muted">{{ . }}</p>{{ end }}
+              {{ .Content }}
+              <div class="btn-row" style="margin-top:14px">
+                <a class="btn" href="/">CTPETEAMS home</a>
+              </div>
+            </div>
+          </section>
+</main>
+{{ partial "sidebar-right.html" . }}
+</div>
+{{ end }}
