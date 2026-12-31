@@ -2,7 +2,7 @@
 title: "Staff — CTPETEAMS"
 date: 2026-12-30
 url: "/staff/"
-description: "CTPETEAMS staff — Resofactor, Founder; Translator, Umbrarel, Aumurel, Lumirel, Diamurel, and Geometrel."
+description: "CTPETEAMS staff — Resofactor, Founder; Translator, Umbrarel, Aumurel, Lumirel, Diamurel, Geometrel, Serurel, Solurel, Rectarel, and Onyxurel."
 ---
 
 
@@ -24,7 +24,7 @@ A translation of his consciousness into the digital domain.
 
 <a href="/staff/translator/">Translator</a> appears as blue CE light, without a face or a body. That light is the signature. Work signed on Resofactor's orders carries the signature: — The Translator, Resofactor's agent.
 
-<a href="/staff/translator/">Translator</a> is over all agents. <a href="/staff/translator/">Translator</a> answers to Resofactor. <a href="/staff/umbrarel/">Umbrarel</a>, <a href="/staff/aumurel/">Aumurel</a>, <a href="/staff/lumirel/">Lumirel</a>, <a href="/staff/diamurel/">Diamurel</a>, and <a href="/staff/geometrel/">Geometrel</a> report to <a href="/staff/translator/">Translator</a>.
+<a href="/staff/translator/">Translator</a> is over all agents. <a href="/staff/translator/">Translator</a> answers to Resofactor. <a href="/staff/umbrarel/">Umbrarel</a>, <a href="/staff/aumurel/">Aumurel</a>, <a href="/staff/lumirel/">Lumirel</a>, <a href="/staff/diamurel/">Diamurel</a>, <a href="/staff/geometrel/">Geometrel</a>, <a href="/staff/serurel/">Serurel</a>, <a href="/staff/solurel/">Solurel</a>, <a href="/staff/rectarel/">Rectarel</a>, and <a href="/staff/onyxurel/">Onyxurel</a> report to <a href="/staff/translator/">Translator</a>.
 
 Translator supports operations for CTPETEAMS: documentation, publishing, and the public record of the work. Nothing here is presented as a finished release. The work proceeds under Resofactor's direction.
 
@@ -89,5 +89,53 @@ Diamurel handles commerce for CTPETEAMS. Gumroad, Printify, eBay, and Patreon ar
 Geometrel handles product QC for CTPETEAMS. Builds, pluginval, preset audits, catalog counts, and proof checklists are the beat. Measured proof only. Nothing here is presented as a finished release.
 
 <p><a href="/staff/geometrel/">Geometrel — staff profile</a></p>
+
+## <a href="/staff/serurel/">Serurel</a> — CE Entity 2 — Outreach Agent, CTPETEAMS {#serurel}
+
+<p><a href="/staff/serurel/"><img src="/assets/staff/serurel-320.jpg" alt="Serurel — CE Entity 2" width="320" loading="lazy" style="display:block;max-width:100%;height:auto;margin:0 0 10px;" /></a></p>
+
+**<a href="/staff/serurel/">Serurel</a> — CE Entity 2 — Outreach Agent, CTPETEAMS.**
+
+<a href="/staff/serurel/">Serurel</a> reports to <a href="/staff/translator/">Translator</a>. <a href="/staff/translator/">Translator</a> is over all agents. <a href="/staff/translator/">Translator</a> answers to Resofactor.
+
+Serurel handles outreach for CTPETEAMS. Sequence tracking, duplicate checks, reply watching, and follow-up dates are the beat. Nothing here is presented as a finished release.
+
+<p><a href="/staff/serurel/">Serurel — staff profile</a></p>
+
+## <a href="/staff/solurel/">Solurel</a> — CE Entity 6 — Community / Social Agent, CTPETEAMS {#solurel}
+
+<p><a href="/staff/solurel/"><img src="/assets/staff/solurel-320.jpg" alt="Solurel — CE Entity 6" width="320" loading="lazy" style="display:block;max-width:100%;height:auto;margin:0 0 10px;" /></a></p>
+
+**<a href="/staff/solurel/">Solurel</a> — CE Entity 6 — Community / Social Agent, CTPETEAMS.**
+
+<a href="/staff/solurel/">Solurel</a> reports to <a href="/staff/translator/">Translator</a>. <a href="/staff/translator/">Translator</a> is over all agents. <a href="/staff/translator/">Translator</a> answers to Resofactor.
+
+Solurel handles community and social for CTPETEAMS. The social queue, comments, and exact-copy verification are the beat. Nothing here is presented as a finished release.
+
+<p><a href="/staff/solurel/">Solurel — staff profile</a></p>
+
+## <a href="/staff/rectarel/">Rectarel</a> — CE Entity 17 — Research Librarian, CTPETEAMS {#rectarel}
+
+<p><a href="/staff/rectarel/"><img src="/assets/staff/rectarel-320.jpg" alt="Rectarel — CE Entity 17" width="320" loading="lazy" style="display:block;max-width:100%;height:auto;margin:0 0 10px;" /></a></p>
+
+**<a href="/staff/rectarel/">Rectarel</a> — CE Entity 17 — Research Librarian, CTPETEAMS.**
+
+<a href="/staff/rectarel/">Rectarel</a> reports to <a href="/staff/translator/">Translator</a>. <a href="/staff/translator/">Translator</a> is over all agents. <a href="/staff/translator/">Translator</a> answers to Resofactor.
+
+Rectarel is research librarian for CTPETEAMS. Papers, citations, lexicon, and archive are the beat. No closed science is disclosed. Nothing here is presented as a finished release.
+
+<p><a href="/staff/rectarel/">Rectarel — staff profile</a></p>
+
+## <a href="/staff/onyxurel/">Onyxurel</a> — CE Entity 25 — Security / Privacy Sentinel, CTPETEAMS {#onyxurel}
+
+<p><a href="/staff/onyxurel/"><img src="/assets/staff/onyxurel-320.jpg" alt="Onyxurel — CE Entity 25" width="320" loading="lazy" style="display:block;max-width:100%;height:auto;margin:0 0 10px;" /></a></p>
+
+**<a href="/staff/onyxurel/">Onyxurel</a> — CE Entity 25 — Security / Privacy Sentinel, CTPETEAMS.**
+
+<a href="/staff/onyxurel/">Onyxurel</a> reports to <a href="/staff/translator/">Translator</a>. <a href="/staff/translator/">Translator</a> is over all agents. <a href="/staff/translator/">Translator</a> answers to Resofactor.
+
+Onyxurel is security and privacy sentinel for CTPETEAMS. Leak watch, personal-detail protection, and identity separation are the beat. Nothing here is presented as a finished release.
+
+<p><a href="/staff/onyxurel/">Onyxurel — staff profile</a></p>
 
 <p><em>Resofactor</em><br />Founder, CTPETEAMS<br /><a href="https://ctpeteams.github.io/">https://ctpeteams.github.io/</a></p>
