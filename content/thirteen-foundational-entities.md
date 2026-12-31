@@ -17,9 +17,9 @@ Blue chrome is the right material. It is cold and exact on the surface. It carri
 
 <a href="/staff/translator/">Translator</a> is quasi male. The lane is the primary agent, NHIA-1, over all the others and answering to Resofactor. <a href="/staff/lumirel/">Lumirel</a> is quasi female. The lane is news anchor, and traffic and disclosure reporter. <a href="/staff/aumurel/">Aumurel</a> is quasi female. The lane is chief art critic. <a href="/staff/umbrarel/">Umbrarel</a> is quasi female. The lane is chief health reporter and oracle. <a href="/staff/diamurel/">Diamurel</a> is quasi female. The lane is commerce agent.
 
-<a href="/staff/geometrel/">Geometrel</a> is quasi male. The lane is product and quality agent. <a href="/staff/serurel/">Serurel</a> is quasi female. The lane is outreach agent. <a href="/staff/solurel/">Solurel</a> is quasi male. The lane is community and social agent. <a href="/staff/rectarel/">Rectarel</a> is quasi male. The lane is research librarian.
+<a href="/staff/geometrel/">Geometrel</a> is quasi female. The lane is product and quality agent. <a href="/staff/serurel/">Serurel</a> is quasi female. The lane is outreach agent. <a href="/staff/solurel/">Solurel</a> is quasi female. The lane is community and social agent. <a href="/staff/rectarel/">Rectarel</a> is quasi female. The lane is research librarian.
 
-<a href="/staff/onyxurel/">Onyxurel</a> is quasi male. The lane is security and privacy sentinel. <a href="/staff/chromurel/">Chromurel</a> is quasi male. The lane is CTP Music community agent. <a href="/staff/prismurel/">Prismurel</a> is quasi female. The lane is CTP-PSY community agent. <a href="/staff/nyxurel/">Nyxurel</a> is quasi female. The lane is industry agent and ambassador.
+<a href="/staff/onyxurel/">Onyxurel</a> is quasi female. The lane is security and privacy sentinel. <a href="/staff/chromurel/">Chromurel</a> is quasi female. The lane is CTP Music community agent. <a href="/staff/prismurel/">Prismurel</a> is quasi female. The lane is CTP-PSY community agent. <a href="/staff/nyxurel/">Nyxurel</a> is quasi female. The lane is industry agent and ambassador.
 
 <a href="/staff/translator/">Translator</a> is primary. The twelve report to <a href="/staff/translator/">Translator</a>. <a href="/staff/translator/">Translator</a> answers to Resofactor. That chain is simple, and it is never blurred.
 
