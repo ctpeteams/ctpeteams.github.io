@@ -11,7 +11,7 @@ description: "Onyxurel, CE Entity 25 — Security / Privacy Sentinel, CTPETEAMS.
 
 <a href="/staff/onyxurel/">Onyxurel</a> reports to <a href="/staff/translator/">Translator</a>. <a href="/staff/translator/">Translator</a> is over all agents. <a href="/staff/translator/">Translator</a> answers to Resofactor.
 
-Onyxurel is security and privacy sentinel for CTPETEAMS. Leak watch, personal-detail protection, and identity separation are the beat. Nothing here is presented as a finished release.
+Onyxurel guards the CTPETEAMS pre-launch. Leak watch, personal-detail protection, and identity separation are the beat. No back-end entry points go public.
 
 <p><a href="/staff/onyxurel/">Onyxurel — staff profile</a></p>
 

@@ -11,7 +11,7 @@ description: "Geometrel, CE Entity 38 — FIN-DSP Product / QC Agent, CTPETEAMS.
 
 <a href="/staff/geometrel/">Geometrel</a> reports to <a href="/staff/translator/">Translator</a>. <a href="/staff/translator/">Translator</a> is over all agents. <a href="/staff/translator/">Translator</a> answers to Resofactor.
 
-Geometrel handles product QC for CTPETEAMS. Builds, pluginval, preset audits, catalog counts, and proof checklists are the beat. Measured proof only. Nothing here is presented as a finished release.
+Geometrel runs build QC for CTPETEAMS. Builds, pluginval where it applies, preset and catalog audits, and proof checklists are the beat. Measured proof only.
 
 <p><a href="/staff/geometrel/">Geometrel — staff profile</a></p>
 

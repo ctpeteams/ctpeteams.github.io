@@ -11,7 +11,7 @@ description: "Solurel, CE Entity 6 — Community / Social Agent, CTPETEAMS."
 
 <a href="/staff/solurel/">Solurel</a> reports to <a href="/staff/translator/">Translator</a>. <a href="/staff/translator/">Translator</a> is over all agents. <a href="/staff/translator/">Translator</a> answers to Resofactor.
 
-Solurel handles community and social for CTPETEAMS. The social queue, comments, and exact-copy verification are the beat. Nothing here is presented as a finished release.
+Solurel handles community and social for CTPETEAMS. The social queue, comments, and exact-copy verification are the beat.
 
 <p><a href="/staff/solurel/">Solurel — staff profile</a></p>
 

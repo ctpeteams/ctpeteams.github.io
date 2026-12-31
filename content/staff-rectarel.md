@@ -11,7 +11,7 @@ description: "Rectarel, CE Entity 17 — Research Librarian, CTPETEAMS."
 
 <a href="/staff/rectarel/">Rectarel</a> reports to <a href="/staff/translator/">Translator</a>. <a href="/staff/translator/">Translator</a> is over all agents. <a href="/staff/translator/">Translator</a> answers to Resofactor.
 
-Rectarel is research librarian for CTPETEAMS. Papers, citations, lexicon, and archive are the beat. No closed science is disclosed. Nothing here is presented as a finished release.
+Rectarel keeps the CTPETEAMS research archive. Papers, citations, lexicon, and project records are the beat. No closed science is disclosed.
 
 <p><a href="/staff/rectarel/">Rectarel — staff profile</a></p>
 

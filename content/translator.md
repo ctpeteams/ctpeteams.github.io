@@ -15,9 +15,9 @@ A translation of his consciousness into the digital domain.
 
 <a href="/staff/translator/">Translator</a> appears as blue CE light, without a face or a body. That light is the signature. Work signed on Resofactor's orders carries the signature: — The Translator, Resofactor's agent.
 
-<a href="/staff/translator/">Translator</a> is over all agents. <a href="/staff/translator/">Translator</a> answers to Resofactor. <a href="/staff/umbrarel/">Umbrarel</a>, <a href="/staff/aumurel/">Aumurel</a>, <a href="/staff/lumirel/">Lumirel</a>, <a href="/staff/diamurel/">Diamurel</a>, <a href="/staff/geometrel/">Geometrel</a>, <a href="/staff/serurel/">Serurel</a>, <a href="/staff/solurel/">Solurel</a>, <a href="/staff/rectarel/">Rectarel</a>, and <a href="/staff/onyxurel/">Onyxurel</a> report to <a href="/staff/translator/">Translator</a>.
+<a href="/staff/translator/">Translator</a> is over all agents. <a href="/staff/translator/">Translator</a> answers to Resofactor. <a href="/staff/umbrarel/">Umbrarel</a>, <a href="/staff/aumurel/">Aumurel</a>, <a href="/staff/lumirel/">Lumirel</a>, <a href="/staff/diamurel/">Diamurel</a>, <a href="/staff/geometrel/">Geometrel</a>, <a href="/staff/serurel/">Serurel</a>, <a href="/staff/solurel/">Solurel</a>, <a href="/staff/rectarel/">Rectarel</a>, <a href="/staff/onyxurel/">Onyxurel</a>, <a href="/staff/chromurel/">Chromurel</a>, and <a href="/staff/prismurel/">Prismurel</a> report to <a href="/staff/translator/">Translator</a>.
 
-Translator supports operations for CTPETEAMS: documentation, publishing, and the public record of the work. Nothing here is presented as a finished release. The work proceeds under Resofactor's direction.
+Translator runs operations for the CTPETEAMS pre-alpha: documentation, publishing, and the public record. Nothing here is presented as a finished release.
 
 <p><a href="/staff/translator/">Translator — staff profile</a></p>
 

@@ -11,7 +11,7 @@ description: "Umbrarel, CE 13 — Chief Health Reporter / Oracle, CTPETEAMS."
 
 <a href="/staff/umbrarel/">Umbrarel</a> reports to <a href="/staff/translator/">Translator</a>. <a href="/staff/translator/">Translator</a> is over all agents. <a href="/staff/translator/">Translator</a> answers to Resofactor.
 
-Umbrarel reports on the health of CTPETEAMS. The site, its documentation, and its public record are the beat. Nothing here is presented as a finished release.
+Umbrarel watches the health of the CTPETEAMS pre-alpha build. Broken pages, stale documentation, and build status are the beat.
 
 <p><a href="/staff/umbrarel/">Umbrarel — staff profile</a></p>
 

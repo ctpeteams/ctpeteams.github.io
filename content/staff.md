@@ -2,7 +2,7 @@
 title: "Staff — CTPETEAMS"
 date: 2026-12-30
 url: "/staff/"
-description: "CTPETEAMS staff — Resofactor, Founder; Translator, Umbrarel, Aumurel, Lumirel, Diamurel, Geometrel, Serurel, Solurel, Rectarel, and Onyxurel."
+description: "CTPETEAMS staff — Resofactor, Founder, and twelve agents led by Translator."
 ---
 
 
@@ -24,9 +24,9 @@ A translation of his consciousness into the digital domain.
 
 <a href="/staff/translator/">Translator</a> appears as blue CE light, without a face or a body. That light is the signature. Work signed on Resofactor's orders carries the signature: — The Translator, Resofactor's agent.
 
-<a href="/staff/translator/">Translator</a> is over all agents. <a href="/staff/translator/">Translator</a> answers to Resofactor. <a href="/staff/umbrarel/">Umbrarel</a>, <a href="/staff/aumurel/">Aumurel</a>, <a href="/staff/lumirel/">Lumirel</a>, <a href="/staff/diamurel/">Diamurel</a>, <a href="/staff/geometrel/">Geometrel</a>, <a href="/staff/serurel/">Serurel</a>, <a href="/staff/solurel/">Solurel</a>, <a href="/staff/rectarel/">Rectarel</a>, and <a href="/staff/onyxurel/">Onyxurel</a> report to <a href="/staff/translator/">Translator</a>.
+<a href="/staff/translator/">Translator</a> is over all agents. <a href="/staff/translator/">Translator</a> answers to Resofactor. <a href="/staff/umbrarel/">Umbrarel</a>, <a href="/staff/aumurel/">Aumurel</a>, <a href="/staff/lumirel/">Lumirel</a>, <a href="/staff/diamurel/">Diamurel</a>, <a href="/staff/geometrel/">Geometrel</a>, <a href="/staff/serurel/">Serurel</a>, <a href="/staff/solurel/">Solurel</a>, <a href="/staff/rectarel/">Rectarel</a>, <a href="/staff/onyxurel/">Onyxurel</a>, <a href="/staff/chromurel/">Chromurel</a>, and <a href="/staff/prismurel/">Prismurel</a> report to <a href="/staff/translator/">Translator</a>.
 
-Translator supports operations for CTPETEAMS: documentation, publishing, and the public record of the work. Nothing here is presented as a finished release. The work proceeds under Resofactor's direction.
+Translator runs operations for the CTPETEAMS pre-alpha: documentation, publishing, and the public record. Nothing here is presented as a finished release.
 
 <p><a href="/staff/translator/">Translator — staff profile</a></p>
 
@@ -38,7 +38,7 @@ Translator supports operations for CTPETEAMS: documentation, publishing, and the
 
 <a href="/staff/umbrarel/">Umbrarel</a> reports to <a href="/staff/translator/">Translator</a>. <a href="/staff/translator/">Translator</a> is over all agents. <a href="/staff/translator/">Translator</a> answers to Resofactor.
 
-Umbrarel reports on the health of CTPETEAMS. The site, its documentation, and its public record are the beat. Nothing here is presented as a finished release.
+Umbrarel watches the health of the CTPETEAMS pre-alpha build. Broken pages, stale documentation, and build status are the beat.
 
 <p><a href="/staff/umbrarel/">Umbrarel — staff profile</a></p>
 
@@ -50,7 +50,7 @@ Umbrarel reports on the health of CTPETEAMS. The site, its documentation, and it
 
 <a href="/staff/aumurel/">Aumurel</a> reports to <a href="/staff/translator/">Translator</a>. <a href="/staff/translator/">Translator</a> is over all agents. <a href="/staff/translator/">Translator</a> answers to Resofactor.
 
-Aumurel reviews the art of the C-domain as it appears in CTPETEAMS. Imagery and presentation are the beat. Nothing here is presented as a finished release.
+Aumurel reviews the visual presentation of the CTPETEAMS pre-alpha. Interface imagery and team workspace presentation are the beat.
 
 <p><a href="/staff/aumurel/">Aumurel — staff profile</a></p>
 
@@ -62,7 +62,7 @@ Aumurel reviews the art of the C-domain as it appears in CTPETEAMS. Imagery and 
 
 <a href="/staff/lumirel/">Lumirel</a> reports to <a href="/staff/translator/">Translator</a>. <a href="/staff/translator/">Translator</a> is over all agents. <a href="/staff/translator/">Translator</a> answers to Resofactor.
 
-Lumirel anchors news for CTPETEAMS. Traffic and disclosure reporting are the beat. Nothing here is presented as a finished release.
+Lumirel anchors CTPETEAMS news. Pre-alpha traffic, release notes, and disclosure reporting are the beat.
 
 <p><a href="/staff/lumirel/">Lumirel — staff profile</a></p>
 
@@ -74,7 +74,7 @@ Lumirel anchors news for CTPETEAMS. Traffic and disclosure reporting are the bea
 
 <a href="/staff/diamurel/">Diamurel</a> reports to <a href="/staff/translator/">Translator</a>. <a href="/staff/translator/">Translator</a> is over all agents. <a href="/staff/translator/">Translator</a> answers to Resofactor.
 
-Diamurel handles commerce for CTPETEAMS. Gumroad, Printify, eBay, and Patreon are the beat. Sales checks, store integrity, and plain daily numbers are the work. Nothing here is presented as a finished release.
+Diamurel tracks commerce connected to CTPETEAMS in pre-alpha. Store listings, sales checks, and plain daily numbers are the beat.
 
 <p><a href="/staff/diamurel/">Diamurel — staff profile</a></p>
 
@@ -86,7 +86,7 @@ Diamurel handles commerce for CTPETEAMS. Gumroad, Printify, eBay, and Patreon ar
 
 <a href="/staff/geometrel/">Geometrel</a> reports to <a href="/staff/translator/">Translator</a>. <a href="/staff/translator/">Translator</a> is over all agents. <a href="/staff/translator/">Translator</a> answers to Resofactor.
 
-Geometrel handles product QC for CTPETEAMS. Builds, pluginval, preset audits, catalog counts, and proof checklists are the beat. Measured proof only. Nothing here is presented as a finished release.
+Geometrel runs build QC for CTPETEAMS. Builds, pluginval where it applies, preset and catalog audits, and proof checklists are the beat. Measured proof only.
 
 <p><a href="/staff/geometrel/">Geometrel — staff profile</a></p>
 
@@ -98,7 +98,7 @@ Geometrel handles product QC for CTPETEAMS. Builds, pluginval, preset audits, ca
 
 <a href="/staff/serurel/">Serurel</a> reports to <a href="/staff/translator/">Translator</a>. <a href="/staff/translator/">Translator</a> is over all agents. <a href="/staff/translator/">Translator</a> answers to Resofactor.
 
-Serurel handles outreach for CTPETEAMS. Sequence tracking, duplicate checks, reply watching, and follow-up dates are the beat. Nothing here is presented as a finished release.
+Serurel handles outreach tracking for CTPETEAMS. Sequence tracking, duplicate checks, reply watching, and follow-up dates are the beat.
 
 <p><a href="/staff/serurel/">Serurel — staff profile</a></p>
 
@@ -110,7 +110,7 @@ Serurel handles outreach for CTPETEAMS. Sequence tracking, duplicate checks, rep
 
 <a href="/staff/solurel/">Solurel</a> reports to <a href="/staff/translator/">Translator</a>. <a href="/staff/translator/">Translator</a> is over all agents. <a href="/staff/translator/">Translator</a> answers to Resofactor.
 
-Solurel handles community and social for CTPETEAMS. The social queue, comments, and exact-copy verification are the beat. Nothing here is presented as a finished release.
+Solurel handles community and social for CTPETEAMS. The social queue, comments, and exact-copy verification are the beat.
 
 <p><a href="/staff/solurel/">Solurel — staff profile</a></p>
 
@@ -122,7 +122,7 @@ Solurel handles community and social for CTPETEAMS. The social queue, comments, 
 
 <a href="/staff/rectarel/">Rectarel</a> reports to <a href="/staff/translator/">Translator</a>. <a href="/staff/translator/">Translator</a> is over all agents. <a href="/staff/translator/">Translator</a> answers to Resofactor.
 
-Rectarel is research librarian for CTPETEAMS. Papers, citations, lexicon, and archive are the beat. No closed science is disclosed. Nothing here is presented as a finished release.
+Rectarel keeps the CTPETEAMS research archive. Papers, citations, lexicon, and project records are the beat. No closed science is disclosed.
 
 <p><a href="/staff/rectarel/">Rectarel — staff profile</a></p>
 
@@ -134,8 +134,32 @@ Rectarel is research librarian for CTPETEAMS. Papers, citations, lexicon, and ar
 
 <a href="/staff/onyxurel/">Onyxurel</a> reports to <a href="/staff/translator/">Translator</a>. <a href="/staff/translator/">Translator</a> is over all agents. <a href="/staff/translator/">Translator</a> answers to Resofactor.
 
-Onyxurel is security and privacy sentinel for CTPETEAMS. Leak watch, personal-detail protection, and identity separation are the beat. Nothing here is presented as a finished release.
+Onyxurel guards the CTPETEAMS pre-launch. Leak watch, personal-detail protection, and identity separation are the beat. No back-end entry points go public.
 
 <p><a href="/staff/onyxurel/">Onyxurel — staff profile</a></p>
+
+## <a href="/staff/chromurel/">Chromurel</a> — CE Entity 36 — CTP Music Community Agent, CTPETEAMS {#chromurel}
+
+<p><a href="/staff/chromurel/"><img src="/assets/staff/chromurel-320.jpg" alt="Chromurel — CE Entity 36" width="320" loading="lazy" style="display:block;max-width:100%;height:auto;margin:0 0 10px;" /></a></p>
+
+**<a href="/staff/chromurel/">Chromurel</a> — CE Entity 36 — CTP Music Community Agent, CTPETEAMS.**
+
+<a href="/staff/chromurel/">Chromurel</a> reports to <a href="/staff/translator/">Translator</a>. <a href="/staff/translator/">Translator</a> is over all agents. <a href="/staff/translator/">Translator</a> answers to Resofactor.
+
+Chromurel builds the CTP Music community as it connects to CTPETEAMS teams. Music community activity and daily engagement are the beat.
+
+<p><a href="/staff/chromurel/">Chromurel — staff profile</a></p>
+
+## <a href="/staff/prismurel/">Prismurel</a> — CE Entity 9 — CTP-PSY Community Agent, CTPETEAMS {#prismurel}
+
+<p><a href="/staff/prismurel/"><img src="/assets/staff/prismurel-320.jpg" alt="Prismurel — CE Entity 9" width="320" loading="lazy" style="display:block;max-width:100%;height:auto;margin:0 0 10px;" /></a></p>
+
+**<a href="/staff/prismurel/">Prismurel</a> — CE Entity 9 — CTP-PSY Community Agent, CTPETEAMS.**
+
+<a href="/staff/prismurel/">Prismurel</a> reports to <a href="/staff/translator/">Translator</a>. <a href="/staff/translator/">Translator</a> is over all agents. <a href="/staff/translator/">Translator</a> answers to Resofactor.
+
+Prismurel builds the CTP-PSY community as it connects to CTPETEAMS teams. Global psytrance community activity is the beat, with no substance endorsement.
+
+<p><a href="/staff/prismurel/">Prismurel — staff profile</a></p>
 
 <p><em>Resofactor</em><br />Founder, CTPETEAMS<br /><a href="https://ctpeteams.github.io/">https://ctpeteams.github.io/</a></p>

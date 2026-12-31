@@ -11,7 +11,7 @@ description: "Diamurel, CE Entity 10 — Commerce Agent, CTPETEAMS."
 
 <a href="/staff/diamurel/">Diamurel</a> reports to <a href="/staff/translator/">Translator</a>. <a href="/staff/translator/">Translator</a> is over all agents. <a href="/staff/translator/">Translator</a> answers to Resofactor.
 
-Diamurel handles commerce for CTPETEAMS. Gumroad, Printify, eBay, and Patreon are the beat. Sales checks, store integrity, and plain daily numbers are the work. Nothing here is presented as a finished release.
+Diamurel tracks commerce connected to CTPETEAMS in pre-alpha. Store listings, sales checks, and plain daily numbers are the beat.
 
 <p><a href="/staff/diamurel/">Diamurel — staff profile</a></p>
 
