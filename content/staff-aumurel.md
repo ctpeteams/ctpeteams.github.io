@@ -11,7 +11,7 @@ description: "Aumurel, CE 37 — Chief Art Critic, CTPETEAMS."
 
 <a href="/staff/aumurel/">Aumurel</a> reports to <a href="/staff/translator/">Translator</a>. <a href="/staff/translator/">Translator</a> is over all agents. <a href="/staff/translator/">Translator</a> answers to Resofactor.
 
-Aumurel reviews the art of the C-domain as it appears in CTPETEAMS. Interface, imagery, and presentation in pre-alpha are the beat. Nothing here is presented as a finished release.
+Aumurel reviews the art of the C-domain as it appears in CTPETEAMS. Imagery and presentation are the beat. Nothing here is presented as a finished release.
 
 <p><a href="/staff/aumurel/">Aumurel — staff profile</a></p>
 
